@@ -25,17 +25,34 @@
 # 3. - Find out exactly which numbers change:
 
 - ## a. Agreed Upon Value of Vehicle?
-> was $39,199, next $38,900? (old minus $299 EPAP)
+> was $39,199, next $38,900? (old minus $299 EPAP) <br>
+> answer
 
 - ## b. Acquisition Fee?
-> was $650, expect to be the same
+> was $650, expect to be the same <br>
+> answer
 
-- ## c. Gross capitalized Cost = Agreed Vehicle Value + Acquisition Fee
-> was $39,199 + $650 = $39,849
+- ## c. Gross capitalized Cost = Agreed Vehicle Value + Acquisition Fee (Computed w/ a & b)
+> was $39,199 + $650 = $39,849 <br>
 > next $? + $650 = $?
 
+- ## d. Capitalized Cost Reduction?
+> was $6,900, next $7230? <br>
+> answer
 
-# 4. If not answered, find out how the $1702 due at signing is/was composed.
+- ## e. Adjusted (Net) Capitalized Cost = Gross capitalized Cost - Capitalized Cost Reduction (Computed with c & d)
+> was $39,849 - $6,900 = $32,949 <br>
+> answer
+
+- ## f. Residual Value?
+> was $42,265 x 48.58% =  $20,532.50, expect to be the same <br>
+> answer
+
+- ## g. Depreciation Charge
+> was $42,265 x 48.58% =  $20,532.50, expect to be the same <br>
+> answer
+
+# 4. Find out how the $1702 due at signing is/was composed.
 > if not $1702, what is the amount composed and what are its components?
 
 - ## a. - first monthly payment? How much, $455.61, $474, or some other number?
