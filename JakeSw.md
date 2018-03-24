@@ -6,7 +6,10 @@
 - ## b. - Which payments change, and by how much? Monthly, and cash due at signing?
 > answers
 
-- ## c. What happens if we refuse to sign different paperwork? Seems we did not pay what was "due at signing"?
+- ## c. - Do we have final financing approval from Hyundai Lease Titling Trust?
+> answers
+
+- ## d. What happens if we refuse to sign different paperwork? Seems we did not pay what was "due at signing"?
 > answers
 
 # 2. Find out how long car has been on lot
@@ -97,3 +100,5 @@
 
 - ## a. or b. Either dealer or manufacturer: I was told the manufacturer lease incentive for this model was $7230, not $6900. Does that mean your dealership is going to pocket the $330 difference?
 > if it's an unreimbursed cash discount, shouldn't pay tax on it.
+
+# 6. - Where did sales / use tax of $2557.75 come from, seems to be on $39,350?
