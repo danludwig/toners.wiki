@@ -69,11 +69,30 @@ explain: The fact that the battery had died causes me to suspect that the car ha
 purchased from seller, on date
 ```
 
-# 4. - Find out about cap cost reduction incentive.
+# 4. - Find out exactly which numbers change:
+
+# a. - Agreed Upon Value of Vehicle?
+> was $39,199
+
+
+# 5. - Find out about cap cost reduction incentive.
 
 ## a. - Is the $6900 a manufacturer or dealer incentive?
 ```
 answer
 ```
 
-### > Manufacturer? Then why does the 
+### > Manufacturer? Then why did Alicia sign a Retail Incentive Claim Form?
+```
+suspect so that dealer can get incentive from manufacturer
+```
+
+### > Dealer? I thought there was a manufacturer lease incentive for this model
+```
+if it's an unreimbursed cash discount, shouldn't pay tax on it.
+```
+
+### > Either dealer or manufacturer: I was told the manufacturer lease incentive for this model was $7230, not $6900. Does that mean your dealership is going to pocket the $330 difference?
+```
+if it's an unreimbursed cash discount, shouldn't pay tax on it.
+```
