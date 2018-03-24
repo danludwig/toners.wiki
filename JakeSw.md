@@ -15,7 +15,26 @@ answers
 answers
 ```
 
-# 2. If not answered, find out how the $1702 due at signing is composed.
+# 2. Find out how long car has been on lot
+
+## - a. Did Jake Sweeney buy the car from Kia (the manufacturer) or from a different dealer?
+```
+answers
+```
+
+## - b. What date(s) did Jake Sweeney purchase and take delivery of the vehicle?
+```
+answers
+```
+
+## - c. If they try to dodge or have to lookup, encourage to answer sooner than later. 
+
+explain: The fact that the battery had died causes me to suspect that the car has been sitting neglected on the lot for quite some time, possibly since Summer of 2017, which could make it as old as 9 months. Want to see an invoice from Kia or whoever the vehicle was purchased from to confirm manufacture date of the vehicle, as it will impact our decision whether to sign new paperwork. 
+```
+purchased from seller, on date
+```
+
+# 3. If not answered, find out how the $1702 due at signing is/was composed.
 ```
 if not $1702, what is the amount composed and what are its components?
 ```
@@ -48,25 +67,6 @@ answers
 - ## f. - Other line item(s), if so for what and how much?
 ```
 answers
-```
-
-# 3. Find out how long car has been on lot
-
-## - a. Did Jake Sweeney buy the car from Kia (the manufacturer) or from a different dealer?
-```
-answers
-```
-
-## - b. What date(s) did Jake Sweeney purchase and take delivery of the vehicle?
-```
-answers
-```
-
-## - c. If they try to dodge or have to lookup, encourage to answer sooner than later. 
-
-explain: The fact that the battery had died causes me to suspect that the car has been sitting neglected on the lot for quite some time, possibly since Summer of 2017, which could make it as old as 9 months. Want to see an invoice from Kia or whoever the vehicle was purchased from to confirm manufacture date of the vehicle, as it will impact our decision whether to sign new paperwork. 
-```
-purchased from seller, on date
 ```
 
 # 4. - Find out exactly which numbers change:
