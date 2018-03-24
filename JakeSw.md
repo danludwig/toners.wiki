@@ -1,98 +1,63 @@
 # 1. - Let him explain, just listen. Expect to answer:
 
 - ## a. - How will the paperwork change? Which form(s) need to be altered and resigned?
-```
-answers
-```
+> answers
 
 - ## b. - Which payments change, and by how much? Monthly, and cash due at signing?
-```
-answers
-```
+> answers
 
 - ## c. What happens if we refuse to sign different paperwork? Seems we did not pay what was "due at signing"?
-```
-answers
-```
+> answers
 
 # 2. Find out how long car has been on lot
 
 ## - a. Did Jake Sweeney buy the car from Kia (the manufacturer) or from a different dealer?
-```
-answers
-```
+> answers
 
 ## - b. What date(s) did Jake Sweeney purchase and take delivery of the vehicle?
-```
-answers
-```
+> answers
 
 ## - c. If they try to dodge or have to lookup, encourage to answer sooner than later. 
 
 explain: The fact that the battery had died causes me to suspect that the car has been sitting neglected on the lot for quite some time, possibly since Summer of 2017, which could make it as old as 9 months. Want to see an invoice from Kia or whoever the vehicle was purchased from to confirm manufacture date of the vehicle, as it will impact our decision whether to sign new paperwork. 
-```
-purchased from seller, on date
-```
+> purchased from seller, on date
 
-# 3. If not answered, find out how the $1702 due at signing is/was composed.
-```
-if not $1702, what is the amount composed and what are its components?
-```
+# 3. - Find out exactly which numbers change:
 
-- ## a. - first monthly payment? How much, $455.61, $474, or some other number?
-```
-answers
-```
-
-- ## b. - Doc fee and doc fee sales tax? $450 and $29.25?
-```
-answers
-```
-
-- ## c. - Title and registration? What exact amounts?
-```
-answers
-```
-
-- ## d. - Tax on $6900 cap cost reduction incentive?
-```
-answers
-```
-
-- ## e. - Tax on sum of depreciation and rent charges?
-```
-answers
-```
-
-- ## f. - Other line item(s), if so for what and how much?
-```
-answers
-```
-
-# 4. - Find out exactly which numbers change:
-
-# a. - Agreed Upon Value of Vehicle?
+## a. - Agreed Upon Value of Vehicle?
 > was $39,199
 
+# 4. If not answered, find out how the $1702 due at signing is/was composed.
+> if not $1702, what is the amount composed and what are its components?
+
+- ## a. - first monthly payment? How much, $455.61, $474, or some other number?
+> answers
+
+- ## b. - Doc fee and doc fee sales tax? $450 and $29.25?
+> answers
+
+- ## c. - Title and registration? What exact amounts?
+> answers
+
+- ## d. - Tax on $6900 cap cost reduction incentive?
+> answers
+
+- ## e. - Tax on sum of depreciation and rent charges?
+> answers
+
+- ## f. - Other line item(s), if so for what and how much?
+> answers
 
 # 5. - Find out about cap cost reduction incentive.
 
 ## a. - Is the $6900 a manufacturer or dealer incentive?
-```
-answer
-```
+> answer
 
 ### > Manufacturer? Then why did Alicia sign a Retail Incentive Claim Form?
-```
-suspect so that dealer can get incentive from manufacturer
-```
+> suspect so that dealer can get incentive from manufacturer
 
 ### > Dealer? I thought there was a manufacturer lease incentive for this model
-```
-if it's an unreimbursed cash discount, shouldn't pay tax on it.
-```
+> if it's an unreimbursed cash discount, shouldn't pay tax on it, right?
 
 ### > Either dealer or manufacturer: I was told the manufacturer lease incentive for this model was $7230, not $6900. Does that mean your dealership is going to pocket the $330 difference?
-```
-if it's an unreimbursed cash discount, shouldn't pay tax on it.
-```
+> if it's an unreimbursed cash discount, shouldn't pay tax on it.
