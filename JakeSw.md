@@ -63,6 +63,17 @@ answers
 ```
 
 ## - c. If they try to dodge or have to lookup, encourage to answer sooner than later. 
+
+explain: The fact that the battery had died causes me to suspect that the car has been sitting neglected on the lot for quite some time, possibly since Summer of 2017, which could make it as old as 9 months. Want to see an invoice from Kia or whoever the vehicle was purchased from to confirm manufacture date of the vehicle, as it will impact our decision whether to sign new paperwork. 
 ```
-explain: Noticed pricing on sticker differs from kia.com. That, coupled with the fact that the battery had died, causes me to suspect that the car has been sitting neglected on the lot for quite some time, possibly since Summer of 2017, which could make it as old as 9 months. 
+purchased from seller, on date
 ```
+
+# 4. - Find out about cap cost reduction incentive.
+
+## a. - Is the $6900 a manufacturer or dealer incentive?
+```
+answer
+```
+
+### > Manufacturer? Then why does the 
