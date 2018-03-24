@@ -25,7 +25,15 @@
 # 3. - Find out exactly which numbers change:
 
 - ## a. Agreed Upon Value of Vehicle?
-> was $39,199
+> was $39,199, next $38,900? (old minus $299 EPAP)
+
+- ## b. Acquisition Fee?
+> was $650, expect to be the same
+
+- ## c. Gross capitalized Cost = Agreed Vehicle Value + Acquisition Fee
+> was $39,199 + $650 = $39,849
+> next $? + $650 = $?
+
 
 # 4. If not answered, find out how the $1702 due at signing is/was composed.
 > if not $1702, what is the amount composed and what are its components?
