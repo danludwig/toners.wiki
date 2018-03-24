@@ -25,35 +25,48 @@
 # 3. - Find out exactly which numbers change:
 
 - ## a. Agreed Upon Value of Vehicle?
-> was $39,199, next $38,900? (old minus $299 EPAP) <br>
+> was **$39,199**, next $38,900? (old minus $299 EPAP) <br>
 > answer
 
 - ## b. Acquisition Fee?
-> was $650, expect to be the same <br>
+> was **$650**, expect to be the same <br>
 > answer
 
 - ## c. Gross capitalized Cost = Agreed Vehicle Value + Acquisition Fee (Computed w/ a & b)
-> was $39,199 + $650 = $39,849 <br>
+> was **$39,849** = $39,199 + $650  <br>
 > next $? + $650 = $?
 
 - ## d. Capitalized Cost Reduction?
-> was $6,900, next $7230? <br>
+> was **$6,900**, next $7230? <br>
 > answer
 
 - ## e. Adjusted (Net) Capitalized Cost = Gross capitalized Cost - Capitalized Cost Reduction (Computed with c & d)
-> was $39,849 - $6,900 = $32,949 <br>
+> was **$32,949** = $39,849 - $6,900 <br>
 > answer
 
 - ## f. Residual Value?
-> was $42,265 x 48.58% =  $20,532.50, expect to be the same <br>
+> was **$20,532.50** = $42,265 x 48.58%, expect to be the same <br>
 > answer
 
-- ## g. Depreciation Charge
-> was $42,265 x 48.58% =  $20,532.50, expect to be the same <br>
+- ## g. Depreciation Charge = Adjusted (Net) Cap Cost - Residual (divide by number of payments for monthly)
+> was **$12,416.50** = $32,949 - $20,532.50 (36 payments of **$344.90**) <br>
+> answer
+
+- ## h. Finance Rate / Money Factor
+> was **.00207** expect to be the same (~4.968% APR) <br>
+> answer
+
+- ## i. Rent Charge = (Adjusted (Net) Cap Cost + Residual) x Money Factor
+> was **$3985.46** = ($32,949 + $20,532.50) x .00207 x 36 (36 payments of **$110.71**) <br>
+> answer
+
+- ## i. Monthly Payment = (Depreciation Charge + Rent Charge) / 36
+> was **455.61** = ($12,416.50 + $3985.46) / 36 (Monthly payments total **$16,401.96**) <br>
 > answer
 
 # 4. Find out how the $1702 due at signing is/was composed.
-> if not $1702, what is the amount composed and what are its components?
+> if not $1702, what is the amount composed and what are its components? <br>
+> answer
 
 - ## a. - first monthly payment? How much, $455.61, $474, or some other number?
 > answers
